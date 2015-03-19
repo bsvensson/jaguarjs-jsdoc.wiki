@@ -1,5 +1,3 @@
-Welcome to the jaguarjs-jsdoc wiki!
-
 Changes:
 
 * Pulled in unmerged pull requests from:
